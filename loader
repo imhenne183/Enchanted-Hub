@@ -1,6 +1,6 @@
 local KEY = "EH#1"
 local KEY_FILE = "Silence/SilenceKey.txt"
-local DISCORD = "https://discord.gg/v4PRmDaQX6"
+local DISCORD = "https://discord.gg/Jn43WW2nxb"
 local GITHUB = "https://github.com/silencedevs/SilenceScripts"
 local ROOT = "https://raw.githubusercontent.com/silencedevs/SilenceScripts/refs/heads/main/"
 local SCRIPTS = "https://raw.githubusercontent.com/silencedevs/SilenceScripts/"
@@ -58,7 +58,7 @@ local function download(url)
     end
     pcall(function()
         game:GetService("StarterGui"):SetCore("SendNotification", {
-            Title = "Silence",
+            Title = "Enchanted Hub",
             Text = "Download failed. Check your connection and execute again.",
             Duration = 10,
         })
@@ -138,14 +138,14 @@ local loaded, texts = pcall(import, "Loader/Texts.luau")
 texts = loaded and texts or {}
 
 environment.SilencePrompt = Library:CreateKeyPrompt({
-    Title = "Silence",
+    Title = "Enchanted Hub",
     Description = "Enter the key to use Silence.",
     Logo = ROOT .. (IS_CHRISTMAS and "assets/silence-logo-christmas.png" or "assets/silence-logo-square.png"),
     Accent = Color3.fromHex("E5242A"),
     Greetings = texts.Greetings,
     Translations = texts.Translations,
-    Button = "Execute Silence",
-    Footer = "Made with ♥ by the Silence Team",
+    Button = "Execute Enchanted Hub",
+    Footer = "Made with ♥ by the Enchanted Hub",
     Link = {
         Title = "Get Key",
         Icon = "discord",
